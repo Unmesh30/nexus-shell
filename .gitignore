@@ -1,0 +1,14 @@
+# Build artifacts
+*.o
+*.out
+*.so
+nexus-shell
+
+# Editor-specific files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# macOS files
+.DS_Store

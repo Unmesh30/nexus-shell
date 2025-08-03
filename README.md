@@ -1,5 +1,9 @@
 # Nexus Shell 🚀
 
+<div align="center">
+  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExZ3hpZ3pyd2Q1d2t6c2l6cTJtYjVqY2JvZ3Z6ZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZg/g/pax/25/giphy.gif" alt="Nexus Shell Demo" width="600"/>
+</div>
+
 A modern, AI-enhanced command-line shell built in C that integrates large language models directly into your terminal experience. Nexus Shell combines the power of traditional Unix shells with intelligent AI assistance for programming, system administration, and command-line tasks.
 
 ---
@@ -18,7 +22,6 @@ A modern, AI-enhanced command-line shell built in C that integrates large langua
 - **Debugging Help**: `ai why am I getting segmentation fault?`
 - **System Administration**: `ai how to configure nginx reverse proxy`
 
-
 ### 🏠 **Local & Private**
 - Powered by Ollama for complete local execution
 - No data sent to external servers
@@ -33,6 +36,17 @@ A modern, AI-enhanced command-line shell built in C that integrates large langua
 
 ---
 
+## 🛠️ Technologies Used
+
+*   **C**: Core language for the shell implementation.
+*   **Ollama**: For local AI model execution.
+*   **readline**: For command history and line editing.
+*   **libcurl**: For making HTTP requests to the Ollama API.
+*   **json-c**: For parsing JSON responses from the Ollama API.
+*   **Makefile**: For build automation.
+
+---
+
 ## 🚀 Quick Start
 
 ### Prerequisites
@@ -42,7 +56,7 @@ A modern, AI-enhanced command-line shell built in C that integrates large langua
 
 ### One-Command Setup
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/Unmesh30/nexus-shell.git
 cd nexus-shell
 make setup
 ```
@@ -100,7 +114,6 @@ make install
 🤖 user@hostname:nexus-shell$ ai how to check disk usage on macOS
 ```
 
-
 ### Available Commands
 - `help` - Show available commands
 - `ai [query]` - Ask the AI assistant
@@ -121,7 +134,7 @@ nexus-shell/
 ├── utils.c           # Utility functions (history, prompt)
 ├── Makefile          # Build and installation automation
 ├── README.md         # This file
-└── future-development/ # Advanced features for future development
+└── LICENSE           # Project license
 ```
 
 ---
@@ -254,9 +267,11 @@ ollama pull llama3.2:1b
 
 ## 🤝 Contributing
 
+Contributions are welcome! Please feel free to submit a pull request.
+
 ### Development Setup
 ```bash
-git clone <your-repo>
+git clone https://github.com/Unmesh30/nexus-shell.git
 cd nexus-shell
 make setup
 make dev
@@ -272,7 +287,7 @@ make dev
 
 ## 📄 License
 
-This project is licensed under the MIT License.
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
 
 ---
 

@@ -235,48 +235,4 @@ char *ai_suggest_command(const char *partial) {
     return NULL;
 }
 
-// Project building AI functions
-char* ai_create_project_structure(const char *description, const char *path) {
-    char prompt[2048];
-    snprintf(prompt, sizeof(prompt),
-        "Create a complete project structure for: %s\n"
-        "Target path: %s\n\n"
-        "Provide:\n"
-        "1. Directory structure\n"
-        "2. Main files to create\n"
-        "3. Build system (Makefile, package.json, etc.)\n"
-        "4. Dependencies and setup instructions\n"
-        "5. Basic implementation code\n\n"
-        "Respond with specific file contents and shell commands to set up the project.",
-        description, path
-    );
-    
-    char *response;
-    if(send_ollama_request_with_model(prompt, "llama3.2:1b", &response) == 0) {
-        return response;
-    }
-    
-    return strdup("Failed to generate project structure");
-}
 
-char* ai_debug_build_error(const char *error_output, const char *project_type) {
-    char prompt[2048];
-    snprintf(prompt, sizeof(prompt),
-        "Debug this build error for a %s project:\n\n"
-        "Error output:\n%s\n\n"
-        "Provide:\n"
-        "1. Root cause analysis\n"
-        "2. Specific fix commands\n"
-        "3. Code changes needed\n"
-        "4. Prevention tips\n\n"
-        "Focus on actionable solutions.",
-        project_type, error_output
-    );
-    
-    char *response;
-    if(send_ollama_request_with_model(prompt, "llama3.2:1b", &response) == 0) {
-        return response;
-    }
-    
-    return strdup("Failed to debug build error");
-}

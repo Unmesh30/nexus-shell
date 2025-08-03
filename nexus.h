@@ -86,10 +86,6 @@ int nexus_alias(char **args);
 int nexus_ai(char **args);
 int nexus_pwd(char **args);
 int nexus_env(char **args);
-int nexus_build(char **args);
-int nexus_create(char **args);
-int nexus_debug(char **args);
-int nexus_models(char **args);
 
 // AI functions
 int ai_init(void);
